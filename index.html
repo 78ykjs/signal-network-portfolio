@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="David 的交互式项目网络与个人作品集。" />
     <meta name="theme-color" content="#080808" />
-    <title>DAVID — SYSTEMS & SOFTWARE</title>
+    <title>DAVID — 个人信号空间</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -16,10 +16,10 @@
     <header class="topbar">
       <a class="brand" href="#top" aria-label="返回首页">D<span>/</span>01</a>
       <nav aria-label="主导航">
-        <a href="#network">NETWORK</a><a href="#projects">PROJECTS</a><a href="#about">ABOUT</a>
+        <a href="#network">信号网络</a><a href="#projects">项目档案</a><a href="#about">关于我</a>
       </nav>
       <div class="system-tools">
-        <span class="status"><i></i> SYSTEM ONLINE</span>
+        <span class="status"><i></i> 系统在线</span>
         <div class="colors" aria-label="选择强调色">
           <button class="color active" data-color="#ff4d00" aria-label="信号橙"></button>
           <button class="color" data-color="#246bfd" aria-label="电光蓝"></button>
@@ -32,48 +32,48 @@
     <main id="top">
       <section class="hero" id="network" aria-labelledby="hero-title">
         <div class="hero-copy">
-          <p class="eyebrow">PORTFOLIO / 2026</p>
-          <h1 id="hero-title">SYSTEMS<br><span>&amp; SOFTWARE</span></h1>
-          <p class="intro">我设计能够被理解、被维护、并持续演进的软件系统。</p>
+          <p class="eyebrow">个人主页 / 2026</p>
+          <h1 id="hero-title">我的<br><span>信号空间</span></h1>
+          <p class="intro">在这里记录我的项目、思考与持续生长的技术轨迹。</p>
           <div class="hero-links">
-            <a href="https://github.com/" target="_blank" rel="noreferrer">GITHUB ↗</a>
-            <a href="mailto:hello@example.com">CONTACT ↗</a>
+            <a href="https://github.com/" target="_blank" rel="noreferrer">代码主页 ↗</a>
+            <a href="mailto:hello@example.com">联系我 ↗</a>
           </div>
         </div>
         <div class="network-shell">
           <canvas id="network-canvas" aria-label="可交互的三维项目关系网络"></canvas>
           <div class="canvas-grid" aria-hidden="true"></div>
-          <div class="coordinates"><span>X 118.240</span><span>Y 031.492</span><span id="fps">60 FPS</span></div>
+          <div class="coordinates"><span>横轴 118.240</span><span>纵轴 031.492</span><span id="fps">60 帧/秒</span></div>
           <div id="tooltip" class="tooltip" role="status"></div>
           <div class="network-controls">
-            <span>DRAG TO ORBIT / SCROLL TO ZOOM</span>
-            <button id="reset-view">RESET VIEW ↺</button>
+            <span>拖动旋转 / 滚轮缩放</span>
+            <button id="reset-view">重置视角 ↺</button>
           </div>
         </div>
-        <div class="hero-index"><span>01</span><span>SELECTED WORK / LIVE NETWORK</span></div>
+        <div class="hero-index"><span>01</span><span>代表项目 / 实时网络</span></div>
       </section>
 
       <section class="projects-section" id="projects" aria-labelledby="projects-title">
-        <div class="section-heading"><p>02 / PROJECT INDEX</p><h2 id="projects-title">SELECTED<br>WORK</h2><p class="count">06 PROJECTS<br>04 DISCIPLINES</p></div>
+        <div class="section-heading"><p>02 / 项目索引</p><h2 id="projects-title">代表<br>项目</h2><p class="count">06 个项目<br>04 个方向</p></div>
         <div id="project-list" class="project-list"></div>
       </section>
 
       <section class="about" id="about" aria-labelledby="about-title">
-        <p class="eyebrow">03 / PROFILE</p>
-        <div><h2 id="about-title">ENGINEERING<br>WITH INTENT.</h2></div>
+        <p class="eyebrow">03 / 个人简介</p>
+        <div><h2 id="about-title">以思考<br>构建系统</h2></div>
         <div class="about-copy">
           <p>我关注复杂系统背后的结构：从数据、接口和模型，到最终呈现在人面前的清晰体验。</p>
-          <dl><div><dt>FOCUS</dt><dd>AI SYSTEMS<br>WEB ENGINEERING<br>DATA INTERFACES</dd></div><div><dt>AVAILABLE</dt><dd>COLLABORATION<br>OPEN SOURCE<br>EXPERIMENTS</dd></div></dl>
-          <a class="contact-link" href="mailto:hello@example.com">START A CONVERSATION <span>↗</span></a>
+          <dl><div><dt>关注方向</dt><dd>智能系统<br>网页工程<br>数据界面</dd></div><div><dt>合作方式</dt><dd>项目协作<br>开源共建<br>技术实验</dd></div></dl>
+          <a class="contact-link" href="mailto:hello@example.com">开始交流 <span>↗</span></a>
         </div>
       </section>
     </main>
 
     <aside id="detail-panel" class="detail-panel" aria-hidden="true" aria-labelledby="detail-name">
-      <button id="close-detail" class="close" aria-label="关闭项目详情">CLOSE ×</button>
+      <button id="close-detail" class="close" aria-label="关闭项目详情">关闭 ×</button>
       <p id="detail-id" class="eyebrow"></p><h2 id="detail-name"></h2><p id="detail-description"></p>
       <div id="detail-tech" class="detail-tech"></div><div class="detail-meta"><span id="detail-stars"></span><span id="detail-date"></span></div>
-      <a id="detail-link" class="contact-link" href="#" target="_blank" rel="noreferrer">VIEW REPOSITORY <span>↗</span></a>
+      <a id="detail-link" class="contact-link" href="#" target="_blank" rel="noreferrer">查看代码仓库 <span>↗</span></a>
     </aside>
     <div id="panel-backdrop" class="panel-backdrop"></div>
 
