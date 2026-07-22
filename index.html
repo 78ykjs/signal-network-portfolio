@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="David 的交互式项目网络与个人作品集。" />
+    <meta name="theme-color" content="#080808" />
+    <title>DAVID — SYSTEMS & SOFTWARE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#projects">跳到项目列表</a>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="返回首页">D<span>/</span>01</a>
+      <nav aria-label="主导航">
+        <a href="#network">NETWORK</a><a href="#projects">PROJECTS</a><a href="#about">ABOUT</a>
+      </nav>
+      <div class="system-tools">
+        <span class="status"><i></i> SYSTEM ONLINE</span>
+        <div class="colors" aria-label="选择强调色">
+          <button class="color active" data-color="#ff4d00" aria-label="信号橙"></button>
+          <button class="color" data-color="#246bfd" aria-label="电光蓝"></button>
+          <button class="color" data-color="#b6ff3b" aria-label="荧光绿"></button>
+          <button class="color" data-color="#ff3040" aria-label="警示红"></button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" id="network" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">PORTFOLIO / 2026</p>
+          <h1 id="hero-title">SYSTEMS<br><span>&amp; SOFTWARE</span></h1>
+          <p class="intro">我设计能够被理解、被维护、并持续演进的软件系统。</p>
+          <div class="hero-links">
+            <a href="https://github.com/" target="_blank" rel="noreferrer">GITHUB ↗</a>
+            <a href="mailto:hello@example.com">CONTACT ↗</a>
+          </div>
+        </div>
+        <div class="network-shell">
+          <canvas id="network-canvas" aria-label="可交互的三维项目关系网络"></canvas>
+          <div class="canvas-grid" aria-hidden="true"></div>
+          <div class="coordinates"><span>X 118.240</span><span>Y 031.492</span><span id="fps">60 FPS</span></div>
+          <div id="tooltip" class="tooltip" role="status"></div>
+          <div class="network-controls">
+            <span>DRAG TO ORBIT / SCROLL TO ZOOM</span>
+            <button id="reset-view">RESET VIEW ↺</button>
+          </div>
+        </div>
+        <div class="hero-index"><span>01</span><span>SELECTED WORK / LIVE NETWORK</span></div>
+      </section>
+
+      <section class="projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading"><p>02 / PROJECT INDEX</p><h2 id="projects-title">SELECTED<br>WORK</h2><p class="count">06 PROJECTS<br>04 DISCIPLINES</p></div>
+        <div id="project-list" class="project-list"></div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <p class="eyebrow">03 / PROFILE</p>
+        <div><h2 id="about-title">ENGINEERING<br>WITH INTENT.</h2></div>
+        <div class="about-copy">
+          <p>我关注复杂系统背后的结构：从数据、接口和模型，到最终呈现在人面前的清晰体验。</p>
+          <dl><div><dt>FOCUS</dt><dd>AI SYSTEMS<br>WEB ENGINEERING<br>DATA INTERFACES</dd></div><div><dt>AVAILABLE</dt><dd>COLLABORATION<br>OPEN SOURCE<br>EXPERIMENTS</dd></div></dl>
+          <a class="contact-link" href="mailto:hello@example.com">START A CONVERSATION <span>↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <aside id="detail-panel" class="detail-panel" aria-hidden="true" aria-labelledby="detail-name">
+      <button id="close-detail" class="close" aria-label="关闭项目详情">CLOSE ×</button>
+      <p id="detail-id" class="eyebrow"></p><h2 id="detail-name"></h2><p id="detail-description"></p>
+      <div id="detail-tech" class="detail-tech"></div><div class="detail-meta"><span id="detail-stars"></span><span id="detail-date"></span></div>
+      <a id="detail-link" class="contact-link" href="#" target="_blank" rel="noreferrer">VIEW REPOSITORY <span>↗</span></a>
+    </aside>
+    <div id="panel-backdrop" class="panel-backdrop"></div>
+
+    <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.179.1/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.179.1/examples/jsm/"}}</script>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
