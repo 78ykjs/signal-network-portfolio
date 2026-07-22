@@ -7,6 +7,9 @@ nav a{width:34px;height:34px;border:1px solid transparent}
 nav a:hover,nav a:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
 .status{width:12px;height:12px;display:grid;place-items:center}
 .status i{margin:0}
+.colors{padding:9px 11px;border:1px solid var(--line);background:#0d0d0d;gap:11px}
+.color{width:16px;height:16px}
+.color:hover,.color:focus-visible{transform:scale(1.18);outline:1px solid var(--fg);outline-offset:3px}
 .hero-links{gap:12px}
 .hero-links a{width:42px;height:42px;border:1px solid var(--line);padding:0}
 .hero-links a:hover,.hero-links a:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
@@ -14,6 +17,12 @@ nav a:hover,nav a:focus-visible{border-color:var(--accent);color:var(--accent);o
 .gesture-mark i{display:block;width:4px;height:4px;background:var(--muted);border-radius:50%}
 .gesture-mark i:nth-child(2){width:22px;height:1px;border-radius:0}
 .network-controls button{width:38px;height:38px;display:grid;place-items:center;padding:0}
+.network-fallback{position:absolute;inset:52px 34px 64px;z-index:2;pointer-events:none;opacity:1;transition:opacity .7s ease}
+.network-fallback:before,.network-fallback:after{content:"";position:absolute;left:12%;right:10%;height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent);transform-origin:center;opacity:.55}
+.network-fallback:before{top:44%;transform:rotate(8deg)}.network-fallback:after{top:59%;transform:rotate(-6deg)}
+.network-fallback>i{position:absolute;left:var(--x);top:var(--y);display:block;width:calc(11px * var(--s));height:calc(11px * var(--s));border:1px solid var(--accent);background:#080808;border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 5px rgba(255,77,0,.05)}
+.network-fallback>i:nth-child(2),.network-fallback>i:nth-child(5){background:var(--accent)}
+.webgl-ready .network-fallback{opacity:0;pointer-events:none}
 .signal-rule{flex:1;display:flex;align-items:center;gap:0;max-width:360px}
 .signal-rule:before,.signal-rule:after{content:"";height:1px;background:var(--line);flex:1}
 .signal-rule i{width:5px;height:5px;border:1px solid var(--accent);border-radius:50%;margin:0 9px}
@@ -30,10 +39,16 @@ nav a:hover,nav a:focus-visible{border-color:var(--accent);color:var(--accent);o
 .signature-line{fill:none;stroke:var(--line);stroke-width:1.5;vector-effect:non-scaling-stroke}
 .signature-line.faint{stroke:#171717}
 .signature-line.branch{stroke:#303030;stroke-dasharray:3 7}
+.flow-layer path{fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-dasharray:2 32;vector-effect:non-scaling-stroke;animation:signal-stream 5.5s linear infinite}
+.flow-layer path:nth-child(2){animation-duration:7.5s;animation-direction:reverse;opacity:.65}
 .signature-rings circle{fill:none;stroke:#303030;stroke-width:1;stroke-dasharray:2 5;vector-effect:non-scaling-stroke}
 .signature-nodes circle{fill:var(--bg);stroke:var(--accent);stroke-width:1.5;vector-effect:non-scaling-stroke}
 .signature-nodes circle:nth-child(2),.signature-nodes circle:nth-child(6){fill:var(--accent)}
+.signature-nodes circle{transform-box:fill-box;transform-origin:center;animation:signal-node-pulse 3.8s ease-in-out infinite}
+.signature-nodes circle:nth-child(3n){animation-delay:-1.3s}.signature-nodes circle:nth-child(3n+1){animation-delay:-2.5s}
 .signature-pulses path{fill:none;stroke:var(--muted);stroke-width:1;vector-effect:non-scaling-stroke}
+@keyframes signal-stream{to{stroke-dashoffset:-136}}
+@keyframes signal-node-pulse{0%,100%{opacity:.48;transform:scale(.82)}50%{opacity:1;transform:scale(1.12)}}
 .about-action{width:58px;height:58px;border:1px solid var(--fg);margin-left:36px}
 .about-action:hover,.about-action:focus-visible{border-color:var(--accent);color:var(--accent);outline:none}
 .close{width:36px;height:36px;display:grid;place-items:center}

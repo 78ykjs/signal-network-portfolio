@@ -56,6 +56,10 @@
         </div>
         <div class="network-shell">
           <canvas id="network-canvas" aria-label="可交互的三维项目关系网络"></canvas>
+          <div id="network-fallback" class="network-fallback" aria-label="项目网络降级视图">
+            <i style="--x:18%;--y:28%;--s:1.15"></i><i style="--x:43%;--y:20%;--s:.95"></i><i style="--x:74%;--y:31%;--s:.82"></i>
+            <i style="--x:79%;--y:68%;--s:.7"></i><i style="--x:52%;--y:76%;--s:.88"></i><i style="--x:27%;--y:66%;--s:.68"></i>
+          </div>
           <div class="canvas-grid" aria-hidden="true"></div>
           <div class="coordinates"><span>横轴 118.240</span><span>纵轴 031.492</span><span id="fps">60 帧/秒</span></div>
           <div id="tooltip" class="tooltip" role="status"></div>
@@ -68,7 +72,7 @@
       </section>
 
       <section class="projects-section" id="projects" aria-labelledby="projects-title">
-        <div class="section-heading"><p>02 / 项目索引</p><h2 id="projects-title">代表<br>项目</h2><p class="count">06 个项目<br>04 个方向</p></div>
+        <div class="section-heading"><p>02 / 项目索引</p><h2 id="projects-title">代表项目</h2><p class="count">10 个演示节点<br>等待真实仓库</p></div>
         <div id="project-list" class="project-list"></div>
       </section>
 
@@ -82,6 +86,7 @@
             </g>
             <path class="signature-line" d="M20 172C110 172 125 72 220 72s105 158 205 158 112-125 210-125 116 68 205 68h100"/>
             <path class="signature-line faint" d="M20 225c120 0 128-154 260-154s142 183 280 183 150-116 380-116"/>
+            <g class="flow-layer"><path d="M20 172C110 172 125 72 220 72s105 158 205 158 112-125 210-125 116 68 205 68h100"/><path d="M20 225c120 0 128-154 260-154s142 183 280 183 150-116 380-116"/></g>
             <path class="signature-line branch" d="M220 72c35 60 58 76 100 96M425 230c48-52 71-68 118-74M635 105c55-62 87-69 135-46M840 173c-20 38-44 61-76 78"/>
             <g class="signature-rings"><circle cx="220" cy="72" r="25"/><circle cx="635" cy="105" r="32"/><circle cx="840" cy="173" r="19"/></g>
             <g class="signature-nodes"><circle cx="20" cy="172" r="5"/><circle cx="220" cy="72" r="9"/><circle cx="320" cy="168" r="4"/><circle cx="425" cy="230" r="6"/><circle cx="543" cy="156" r="4"/><circle cx="635" cy="105" r="11"/><circle cx="770" cy="59" r="5"/><circle cx="764" cy="251" r="4"/><circle cx="840" cy="173" r="7"/><circle cx="940" cy="173" r="4"/></g>
