@@ -1244,7 +1244,7 @@ html{scroll-padding-top:88px}a:focus-visible,button:focus-visible,[tabindex]:foc
       </a>
 
       <nav class="nav-links" aria-label="主导航">
-        <a href="#top">首页</a><a href="#field-guide">物种图鉴</a>
+        <a href="#top">首页</a><a href="#field-guide">潮汐档案</a>
         <a href="#cabinet">互动展柜</a>
         <a href="#library">图书馆</a><a href="#archive">作品与记录</a>
       </nav>
@@ -1282,9 +1282,7 @@ html{scroll-padding-top:88px}a:focus-visible,button:focus-visible,[tabindex]:foc
             <span>~/about-me.txt</span>
             
           </div>
-          <div class="manifesto-body" id="manifesto-text" contenteditable="false">
-            我是电子蛞蝓，eNudibranchia。欢迎来到我的字符海洋。这里收集代码、阅读与好奇心，也住着几只慢慢游动的小伙伴。把想法做成小实验，把值得留下的东西收进书架。
-          </div>
+          <div class="manifesto-body" id="manifesto-text" contenteditable="false">Hi，我是电子蛞蝓，欢迎。</div>
         </div>
 
         <div class="hero-cta-row">
@@ -1311,7 +1309,7 @@ html{scroll-padding-top:88px}a:focus-visible,button:focus-visible,[tabindex]:foc
           <p id="species-preview-group" class="mono"></p>
           <p id="species-preview-feature"></p>
           <p id="species-preview-habit"></p>
-          <a href="#field-guide" class="text-link">[ 打开全部物种档案 ]</a>
+          <a href="#field-guide" class="text-link">[ 打开潮汐档案 ]</a>
         </div>
 
         <!-- Brainwave Rhythm Selector -->
@@ -1347,7 +1345,9 @@ html{scroll-padding-top:88px}a:focus-visible,button:focus-visible,[tabindex]:foc
        3. INTERACTIVE CABINET OF CURIOSITIES (互动展柜)
        ======================================================================== -->
   <section id="field-guide"><div class="container">
-    <div class="section-header"><div><div class="section-eyebrow mono">~/field-guide / SPECIES REGISTER</div><h2 class="section-title">海蛞蝓物种档案</h2><p class="section-desc">从轮廓认识它们，再看看各自生活的海。</p></div><span class="mono">8 SPECIES</span></div>
+    <div class="section-header"><div><div class="section-eyebrow mono">~/tides / SPECIES & COMPANIONS</div><h2 class="section-title">潮汐档案</h2><p class="section-desc">认识物种，也挑选在这片海里巡游的伙伴。</p></div><span class="mono">8 SPECIES</span></div>
+    <div id="tide-controls-mount"></div>
+    <h3 class="register-title">海蛞蝓物种档案</h3>
     <p class="catalog-intro">海蛞蝓包含多个类群，本册同时收录裸鳃类和囊舌类。形态为 ASCII 简化示意，不用于野外鉴定；档案中的自然习性附资料来源，网页巡游是据此创作的动画，不代表实测速度或真实群游行为。</p>
     <label class="catalog-search">查找物种<input id="species-search" type="search" placeholder="学名、类群或特征"></label>
     <div id="species-register" class="species-register"></div><p id="species-empty" hidden>没有匹配的物种。</p>
