@@ -1,0 +1,3 @@
+#tide-layer{position:fixed;inset:0;width:100%;height:100%;z-index:105;pointer-events:none;background:transparent;contain:strict}
+.tide-caption{position:fixed;right:24px;bottom:64px;z-index:104;pointer-events:none;font-family:Georgia,"Noto Serif SC",serif;font-size:11px;letter-spacing:2px;color:var(--text-muted);opacity:.65}
+@media(max-width:600px){.tide-caption{right:18px;bottom:60px;font-size:10px}}
